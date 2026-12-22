@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九么网页版_九么网页版在线登录入口_九么网页版登录官网</title>
+<meta name="description" content="九么网页版官方品牌站，提供九么网页版在线登录入口、九么网页版下载安装指引与九么网页版官网使用教程，安全稳定，随时畅享。">
+<meta name="keywords" content="九么网页版,九么网页版在线登录入口,九么网页版登录官网,九么网页版下载">
+<meta property="og:title" content="九么网页版_九么网页版在线登录入口_九么网页版登录官网">
+<meta property="og:description" content="九么网页版官方品牌站，提供九么网页版在线登录入口、九么网页版下载安装指引与九么网页版官网使用教程。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e4f6b'/%3E%3Cpath d='M20 40c0-6 6-8 12-8s12 2 12 8' stroke='%23f2b544' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='24' r='4' fill='%23f2b544'/%3E%3Ccircle cx='40' cy='24' r='4' fill='%23f2b544'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#0e4f6b;
+  --brand-2:#12708f;
+  --brand-light:#e6f2f6;
+  --accent:#e08a1e;
+  --accent-soft:#fdf1dc;
+  --ink:#16232b;
+  --ink-2:#3d5058;
+  --muted:#6b7d85;
+  --line:#d7e3e8;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(14,79,107,.10);
+  --shadow-hover:0 14px 38px rgba(14,79,107,.18);
+  --maxw:1180px;
+  --fs-base:1rem;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:var(--fs-base);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- 顶部工具条 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  color:#eaf4f8;
+  font-size:.82rem;
+}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.45rem 0}
+.topbar span{opacity:.92}
+.topbar a{color:#fff;border-bottom:1px dashed rgba(255,255,255,.5)}
+.topbar a:hover{text-decoration:none;border-bottom-style:solid}
+
+/* ---------- 头部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.28rem;letter-spacing:.5px;color:var(--brand);
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:var(--accent);font-weight:900;font-size:1rem;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;color:var(--brand);font-size:1.1rem;padding:.4rem .7rem;cursor:pointer;
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.nav-links a{
+  padding:.42rem .78rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand);text-decoration:none}
+.nav-cta{
+  background:var(--accent);color:#3a2400 !important;font-weight:800;
+  padding:.5rem 1.05rem;border-radius:10px;
+}
+.nav-cta:hover{background:#ef9d2d !important;color:#3a2400 !important}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(224,138,30,.22),transparent 62%),
+    linear-gradient(160deg,#0b3e55,#12708f 58%,#0e4f6b);
+  color:#eaf5f9;padding:3.4rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:44px 44px;opacity:.55;pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(224,138,30,.18);border:1px solid rgba(224,138,30,.5);
+  color:#ffd79a;padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.65rem);margin-bottom:.7rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffc76e}
+.hero-lead{color:#cfe3ec;font-size:1.03rem;max-width:36em;margin-bottom:1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;justify-content:center;
+  border-radius:11px;padding:.72rem 1.5rem;font-weight:800;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#3a2400;box-shadow:0 8px 20px rgba(224,138,30,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,138,30,.42);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.42);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:#b7d2dd}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;font-weight:800}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:18px;padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.02rem;color:#fff;margin-bottom:.9rem}
+.hero-card ul li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;color:#d3e6ee;
+  padding:.52rem 0;border-bottom:1px dashed rgba(255,255,255,.15);
+}
+.hero-card ul li:last-child{border-bottom:0}
+.hero-card .dot{flex:0 0 auto;width:.55rem;height:.55rem;border-radius:50%;background:var(--accent);margin-top:.6rem}
+
+/* ---------- 通用 section ---------- */
+section{padding:3rem 0}
+.sec-head{max-width:52em;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand)}
+.sec-head p{color:var(--muted);font-size:.97rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.45rem;
+}
+.sec-alt{background:#fff;border-block:1px solid var(--line)}
+
+/* ---------- 特性卡片 ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand-2)}
+.card h3{font-size:1.05rem;color:var(--brand);margin-bottom:.5rem}
+.card p{font-size:.92rem;color:var(--ink-2);margin-bottom:0}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.2rem;margin-bottom:.85rem;font-weight:800;
+}
+.badge-num{
+  display:inline-block;background:var(--accent-soft);color:#8a5200;font-size:.74rem;font-weight:800;
+  padding:.15rem .55rem;border-radius:6px;margin-bottom:.6rem;
+}
+
+/* ---------- 大图 + 文字 ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:16px;overflow:hidden;box-shadow:var(--shadow-hover);border:1px solid var(--line)}
+.split figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line)}
+.split h3{font-size:1.15rem;color:var(--brand)}
+.split ul{display:grid;gap:.6rem;margin-top:1rem}
+.split li{
+  font-size:.93rem;color:var(--ink-2);padding-left:1.5rem;position:relative;
+}
+.split li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:900;
+}
+
+/* ---------- 步骤时间线 ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:border-color .2s,transform .2s;
+}
+.step:hover{border-color:var(--brand-2);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:block;font-size:1.5rem;font-weight:900;color:var(--brand-light);
+  -webkit-text-stroke:1px var(--brand-2);margin-bottom:.4rem;letter-spacing:1px;
+}
+.step h3{font-size:.99rem;color:var(--brand);margin-bottom:.35rem}
+.step p{font-size:.89rem;color:var(--ink-2);margin:0}
+
+/* ---------- 筛选 + 搜索 ---------- */
+.filter-bar{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:11px;padding:.5rem .85rem;flex:1 1 240px;max-width:340px;box-shadow:var(--shadow);
+}
+.search-box input{
+  border:0;outline:none;font-family:inherit;font-size:.94rem;color:var(--ink);width:100%;background:transparent;
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.38rem .95rem;
+  font-size:.86rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.info-empty{
+  display:none;background:var(--accent-soft);border:1px dashed #e6b163;border-radius:12px;
+  padding:1rem 1.2rem;color:#7a4b00;font-size:.92rem;
+}
+.info-empty.show{display:block}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  display:flex;flex-direction:column;gap:.55rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--brand-2)}
+.news .meta{font-size:.78rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.tag{
+  background:var(--brand-light);color:var(--brand);font-weight:800;font-size:.72rem;
+  padding:.12rem .5rem;border-radius:5px;
+}
+.news h3{font-size:1rem;color:var(--ink);margin:0}
+.news p{font-size:.9rem;color:var(--ink-2);margin:0}
+.news-foot{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--brand-light);border:1px solid transparent;
+  border-radius:8px;padding:.32rem .7rem;font-size:.84rem;font-weight:700;color:var(--brand);cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.like-btn:hover{background:#d3e8f0}
+.like-btn[aria-pressed="true"]{background:var(--accent);color:#3a2400;border-color:#c47a10}
+.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:transparent;border:1px solid var(--line);
+  border-radius:8px;padding:.32rem .7rem;font-size:.84rem;font-weight:700;color:var(--muted);cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.fav-btn:hover{border-color:var(--accent);color:#8a5200}
+.fav-btn[aria-pressed="true"]{background:#fff4e2;border-color:var(--accent);color:#8a5200}
+
+/* ---------- 博客/教程长文 ---------- */
+.article-list{display:grid;gap:1.1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  box-shadow:var(--shadow);
+}
+.article h3{font-size:1.05rem;color:var(--brand);margin-bottom:.5rem}
+.article p{font-size:.93rem;color:var(--ink-2)}
+.article .more{
+  background:transparent;border:0;color:var(--brand-2);font-weight:800;font-size:.88rem;cursor:pointer;
+  font-family:inherit;padding:.2rem 0;border-bottom:1px dashed var(--brand-2);
+}
+.article .more:hover{color:var(--accent);border-color:var(--accent)}
+.article .extra{display:none;font-size:.92rem;color:var(--ink-2);border-top:1px dashed var(--line);margin-top:.7rem;padding-top:.7rem}
+.article .extra.open{display:block}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;
+  box-shadow:var(--shadow);transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-2)}
+.faq summary{
+  cursor:pointer;font-weight:800;color:var(--brand);font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:900;font-size:1.05rem;flex:0 0 auto}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.75rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- 评价 ---------- */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.quote{
+  background:#fff;border-left:4px solid var(--accent);border-radius:10px;padding:1.2rem;
+  box-shadow:var(--shadow);
+}
+.quote p{font-size:.93rem;color:var(--ink-2);font-style:italic}
+.quote footer{font-size:.84rem;color:var(--muted);font-weight:700}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#eaf5f9;border-radius:20px;padding:2.3rem;text-align:center;
+  box-shadow:var(--shadow-hover);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.5vw,1.7rem)}
+.cta p{color:#c8e0ea;max-width:44em;margin-inline:auto}
+.cta .hero-actions{justify-content:center;margin-bottom:0}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#0a3445;color:#a9c6d2;padding:2.6rem 0 1.2rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#cfe3ec}
+.site-footer li{padding:.22rem 0}
+.site-footer .brandline{color:#8fb4c3;font-size:.87rem;max-width:30em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7ea3b2;
+}
+
+/* ---------- 悬浮元素 ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.15rem;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#122e3a;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;font-weight:700;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(10,40,52,.6);display:none;place-items:center;z-index:90;padding:1.2rem;
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  max-height:88vh;overflow:auto;
+}
+.modal-panel h3{color:var(--brand);font-size:1.1rem}
+.modal-panel p{font-size:.92rem;color:var(--ink-2)}
+.modal-panel .btn{margin-top:.6rem}
+.modal-close{
+  float:right;background:var(--brand-light);border:0;border-radius:8px;width:2rem;height:2rem;
+  cursor:pointer;color:var(--brand);font-weight:900;font-family:inherit;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  :root{--fs-base:.97rem}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem .9rem 1rem;gap:.15rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem}
+  .nav-bar{position:relative}
+  section{padding:2.2rem 0}
+  .hero{padding:2.4rem 0}
+  .hero-stats{gap:1.1rem}
+  .cta{padding:1.6rem 1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>九么网页版 · 官方入口已于 2026 年 12 月 3 日更新，支持多端同步登录</span>
+    <span>服务热线：400-900-0921 &nbsp;|&nbsp; <a href="#faq">常见问题</a></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="九么网页版 首页">
+      <span class="logo-mark" aria-hidden="true">九</span>
+      九么网页版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav id="navLinks" class="nav-links" aria-label="主导航">
+      <a href="#features">核心能力</a>
+      <a href="#entry">登录入口</a>
+      <a href="#guide">使用教程</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#entry">立即进入</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="hero-badge">九么网页版 · 免安装直接访问</span>
+        <h1 id="hero-title">九么网页版：随时随地打开的<em>在线登录入口</em></h1>
+        <p class="hero-lead">无需下载客户端，打开浏览器即可进入九么网页版。无论使用手机、平板还是桌面电脑，输入官网地址即可完成登录，账号数据在九么网页版官网内实时同步，个人偏好在换设备后依旧保留不变。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看九么网页版登录入口</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用教程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3 秒</strong>平均首屏打开时间</div>
+          <div><strong>4 端</strong>手机/平板/电脑/投屏同步</div>
+          <div><strong>7×24</strong>在线服务与问题响应</div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日推荐">
+        <h2>今日热推 · 九么网页版看点</h2>
+        <ul>
+          <li><span class="dot" aria-hidden="true"></span><span>网页端新增“快捷入口”悬浮按钮，一键回到常用页面。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>九么网页版在线登录入口支持扫码与账号两种方式。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>本月升级了弱网适配，移动数据下加载更稳定。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>收藏夹跨设备同步功能已对全部九么网页版用户开放。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 核心能力 -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Core Capabilities</span>
+        <h2 id="features-title">九么网页版为什么值得长期使用</h2>
+        <p>作为一款以浏览器为载体的产品，九么网页版把“打开即用”放在第一位。下面六项能力，是用户在长期使用中反馈最集中的部分，也是九么网页版区别于传统安装包的核心价值。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <span class="badge-num">免安装</span>
+          <h3>零安装，打开即用</h3>
+          <p>不占用本机存储空间，不需要等待下载与安装。打开浏览器输入九么网页版官网地址，登录后即可进入主界面，临时设备上使用尤为方便。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔄</div>
+          <span class="badge-num">多端同步</span>
+          <h3>账号数据实时同步</h3>
+          <p>九么网页版在线登录入口在多端保持同一账号体系，个人设置、常用记录与收藏内容会自动同步，换设备继续使用时无需重新配置。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <span class="badge-num">安全</span>
+          <h3>登录安全机制完善</h3>
+          <p>支持图形验证、登录设备提醒与异常访问提示。九么网页版建议用户开启二次确认，并在公共设备使用后主动退出账号。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📶</div>
+          <span class="badge-num">网络</span>
+          <h3>弱网环境优化</h3>
+          <p>针对移动网络与公共 Wi-Fi 做了资源分片与懒加载处理，九么网页版在信号波动时也能保持页面可用，减少反复刷新带来的等待。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <span class="badge-num">易用</span>
+          <h3>界面层级清晰</h3>
+          <p>导航结构按使用频率排列，常用功能不超过两步即可触达。九么网页版网页端采用适配大屏的网格布局，在小屏上自动折叠为纵向排列。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <span class="badge-num">服务</span>
+          <h3>在线支持随时响应</h3>
+          <p>遇到登录、访问或功能疑问，可通过官网内的在线支持通道反馈。九么网页版团队会在工作时间内逐条回复，并同步给出处理进度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 登录入口 -->
+  <section id="entry" class="sec-alt" aria-labelledby="entry-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Login Portal</span>
+        <h2 id="entry-title">九么网页版登录入口与访问方式</h2>
+        <p>很多新用户第一次搜索时最关心的是入口是否正规。九么网页版官方入口只通过官方网站发布，认准页面顶部的品牌标识与地址栏提示即可，避免进入名称相近的非官方页面。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="在笔记本电脑浏览器中打开九么网页版在线登录入口的桌面场景" loading="lazy" width="900" height="600">
+          <figcaption>桌面端打开九么网页版，登录入口位于页面右上角</figcaption>
+        </figure>
+        <div>
+          <h3>三种常见访问路径</h3>
+          <ul>
+            <li><strong>直接输入网址：</strong>在浏览器地址栏输入九么网页版官网地址，进入后点击“登录”，无需其他步骤。</li>
+            <li><strong>扫码进入：</strong>九么网页版在线登录入口支持二维码扫码，确认账号后自动完成登录，适合已在手机端登录的用户。</li>
+            <li><strong>账号密码登录：</strong>输入手机号或邮箱及密码，完成图形验证后进入九么网页版主界面。</li>
+            <li><strong>保存到桌面：</strong>支持将九么网页版添加为浏览器快捷方式，下次双击即可直达，效果接近本地应用。</li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.92rem;color:var(--muted)">提示：请勿在陌生设备上勾选“记住登录状态”；如发现异常，可在九么网页版账号中心查看最近的登录记录并主动退出。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用教程 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Getting Started</span>
+        <h2 id="guide-title">四步完成九么网页版初次使用</h2>
+        <p>从首次访问到日常使用，只需下面四个步骤。九么网页版把复杂设置尽量前置，用户上手后基本不需要再做额外调整，这也是许多新用户选择它的原因。</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <h3>访问官网</h3>
+          <p>用任意主流浏览器打开九么网页版官网，页面会自动适配当前屏幕，手机端与电脑端看到的内容一致。</p>
+        </li>
+        <li class="step">
+          <h3>创建或登录账号</h3>
+          <p>新用户按提示完成注册，已有账号直接使用九么网页版登录入口登录，系统会校验账号状态并给出提示。</p>
+        </li>
+        <li class="step">
+          <h3>完善个人偏好</h3>
+          <p>在设置中调整常用选项与显示偏好。九么网页版会把这些配置保存到账号下，换设备后自动恢复。</p>
+        </li>
+        <li class="step">
+          <h3>加入收藏与快捷入口</h3>
+          <p>把常用内容加入收藏，后续通过快捷入口直达。九么网页版的收藏数据支持跨端同步，随用随取。</p>
+        </li>
+      </ol>
+      <div class="split" style="margin-top:2.4rem">
+        <div>
+          <h3>移动端与桌面端的差异说明</h3>
+          <p>九么网页版在移动端采用纵向流式布局，导航自动折叠为菜单按钮，主要内容单列呈现，便于拇指操作。桌面端则启用多列网格，同屏信息量更大，适合连续浏览与对比。</p>
+          <p>两端的账号、收藏与偏好完全一致，区别仅在展示方式。若在小屏设备上访问九么网页版，建议横屏使用以获得更好的浏览体验；平板端则可直接使用自适应网格布局。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=70" alt="在手机上浏览九么网页版移动页面，导航折叠为菜单按钮" loading="lazy" width="900" height="640">
+          <figcaption>移动端九么网页版：导航折叠、单列流式布局</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态资讯（含筛选 + 搜索 + 点赞 + 收藏） -->
+  <section id="news" class="sec-alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News &amp; Updates</span>
+        <h2 id="news-title">九么网页版动态与使用资讯</h2>
+        <p>这里汇总九么网页版的功能更新、使用技巧与常见场景说明。可通过标签筛选或关键词搜索快速定位内容，每条资讯都支持点赞与收藏，方便你标记感兴趣的部分。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="sr-only" for="newsSearch">搜索九么网页版资讯</label>
+          <input id="newsSearch" type="search" placeholder="搜索标题或关键词，例如：登录、教程" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="资讯标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="更新" aria-pressed="false">更新</button>
+          <button class="chip" data-tag="教程" aria-pressed="false">教程</button>
+          <button class="chip" data-tag="安全" aria-pressed="false">安全</button>
+          <button class="chip" data-tag="体验" aria-pressed="false">体验</button>
+        </div>
+      </div>
+
+      <div class="info-empty" id="newsEmpty">没有找到匹配的九么网页版资讯，试试更换关键词或切换标签。</div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news" data-tag="更新" data-text="九么网页版 快捷入口 更新 登录">
+          <div class="meta"><span class="tag">更新</span><span>2026-12-01</span></div>
+          <h3>九么网页版新增快捷入口悬浮按钮</h3>
+          <p>页面右侧新增悬浮入口，登录后可一键返回常用页面，减少反复查找地址的步骤。该功能在移动端同样可用，点击后自动收起导航。</p>
+          <div class="news-foot">
+            <button class="like-btn" aria-pressed="false" data-count="128">👍 <span class="n">128</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="news" data-tag="教程" data-text="九么网页版 扫码登录 教程 入口">
+          <div class="meta"><span class="tag">教程</span><span>2026-11-26</span></div>
+          <h3>九么网页版扫码登录入口怎么用</h3>
+          <p>在九么网页版在线登录入口选择扫码方式，用已登录的手机端确认即可完成身份校验，全过程约三秒，适合临时设备快速进入。</p>
+          <div class="news-foot">
+            <button class="like-btn" aria-pressed="false" data-count="214">👍 <span class="n">214</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="news" data-tag="安全" data-text="九么网页版 安全 公共设备 退出登录 密码">
+          <div class="meta"><span class="tag">安全</span><span>2026-11-18</span></div>
+          <h3>公共设备使用九么网页版的安全建议</h3>
+          <p>在网吧、共享电脑等环境登录九么网页版时，建议不要勾选记住状态，离开前手动退出，并在账号中心核对最近登录设备记录。</p>
+          <div class="news-foot">
+            <button class="like-btn" aria-pressed="false" data-count="96">👍 <span class="n">96</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="news" data-tag="体验" data-text="九么网页版 弱网 移动网络 加载 优化">
+          <div class="meta"><span class="tag">体验</span><span>2026-11-09</span></div>
+          <h3>弱网环境下的九么网页版加载优化</h3>
+          <p>本月对资源加载顺序做了调整，九么网页版在移动网络下首屏更稳，切换页面时不再出现明显的空白等待，流量消耗也有所下降。</p>
+          <div class="news-foot">
+            <button class="like-btn" aria-pressed="false" data-count="73">👍 <span class="n">73</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="news" data-tag="更新" data-text="九么网页版 收藏夹 跨设备 同步">
+          <div class="meta"><span class="tag">更新</span><span>2026-10-28</span></div>
+          <h3>收藏夹跨设备同步面向全部用户开放</h3>
+          <p>此前仅部分用户可用的收藏同步能力，现已对全部九么网页版用户开放。在手机端收藏的内容，桌面端登录后即可在同一列表中查看。</p>
+          <div class="news-foot">
+            <button class="like-btn" aria-pressed="false" data-count="158">👍 <span class="n">158</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="news" data-tag="教程" data-text="九么网页版 添加桌面 快捷方式 浏览器">
+          <div class="meta"><span class="tag">教程</span><span>2026-10-15</span></div>
+          <h3>把九么网页版添加到桌面快捷方式</h3>
+          <p>在浏览器菜单中选择“添加到主屏幕”或“创建快捷方式”，之后双击图标即可直达九么网页版，体验接近独立应用，且不占用存储空间。</p>
+          <div class="news-foot">
+            <button class="like-btn" aria-pressed="false" data-count="64">👍 <span class="n">64</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度解析 -->
+  <section aria-labelledby="deep-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">In-depth</span>
+        <h2 id="deep-title">关于九么网页版的三个常见误区</h2>
+        <p>使用过程中，很多疑问其实来自对网页端产品的固有印象。下面结合九么网页版的实际机制，把最常见的三点说明清楚。</p>
+      </div>
+      <div class="article-list">
+        <article class="article">
+          <h3>误区一：网页版功能一定比客户端少</h3>
+          <p>九么网页版在核心能力上与客户端保持一致，账号、数据与设置通过统一后台同步。浏览器只是载体，并不意味能力缩水，日常使用几乎感受不到差别。</p>
+          <button class="more" aria-expanded="false">展开更多说明</button>
+          <div class="extra">实际上，九么网页版还因不受安装环境限制，在多设备切换场景下更占优势。用户在办公室电脑、家里平板与手机之间来回切换时，只需登录同一账号，界面状态与收藏内容都会自动衔接，不会出现“换一台设备就要重新配置”的情况。</div>
+        </article>
+        <article class="article">
+          <h3>误区二：浏览器关闭后数据会丢失</h3>
+          <p>只要使用账号登录，九么网页版的数据都会保存在账号下，与是否关闭浏览器没有关系。关闭页面与退出账号是两个不同概念，前者不影响数据，后者才会结束登录状态。</p>
+          <button class="more" aria-expanded="false">展开更多说明</button>
+          <div class="extra">对于习惯“随手关标签页”的用户，这一点尤为重要。九么网页版在每次登录时都会从账号中恢复个人偏好，因此不需要担心临时关掉页面造成设置丢失。若在公共设备上使用，建议关闭页面前主动退出账号。</div>
+        </article>
+        <article class="article">
+          <h3>误区三：入口越复杂说明功能越强</h3>
+          <p>九么网页版刻意把入口收敛到最少层级。官网首页即可看到登录按钮，登录后主要功能集中在导航与快捷入口，不需要层层点开菜单，降低新用户的理解成本。</p>
+          <button class="more" aria-expanded="false">展开更多说明</button>
+          <div class="extra">九么网页版的界面设计遵循“常用优先”的原则：使用频率高的功能放在首屏可见位置，低频设置收进二级页面。这样既保证了界面简洁，也让深度使用时的路径依然清晰可控。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section class="sec-alt" aria-labelledby="voice-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">User Voices</span>
+        <h2 id="voice-title">真实使用场景中的九么网页版</h2>
+        <p>来自不同使用环境的用户反馈，能更直观地说明九么网页版在实际生活中的定位。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>“公司电脑不方便装软件，用九么网页版打开就能处理正事，下班回家在手机上接着做，进度一点没丢。”</p>
+          <footer>—— 杭州 · 产品助理</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“给父母教了两次就会用了，九么网页版的按钮很大，登录入口也显眼，不用再远程帮他们找半天。”</p>
+          <footer>—— 成都 · 家庭用户</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“经常在不同城市的网吧临时用，九么网页版是我用过最省事的，扫码就进，走之前退出账号也安心。”</p>
+          <footer>—— 武汉 · 自由职业者</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“平板横屏看九么网页版很舒服，网格排布合理，不会出现挤成一团的情况，这点做得挺细致。”</p>
+          <footer>—— 南京 · 设计师</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">九么网页版常见问题解答</h2>
+        <p>汇总了关于九么网页版在线入口、登录状态与浏览器兼容的高频疑问，点击标题即可展开查看答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>九么网页版的官方入口如何确认？</summary>
+          <p>请通过官网首页进入，页面顶部有“九么网页版”品牌标识与统一导航。若发现地址与官网不一致，或页面出现大量弹窗诱导，应立即关闭并重新从官网进入。</p>
+        </details>
+        <details>
+          <summary>登录九么网页版时提示验证失败怎么办？</summary>
+          <p>先检查网络是否稳定，再确认输入的账号与密码无误；若多次失败，可稍等数分钟后重试，或通过官网内在线支持通道反馈情况。</p>
+        </details>
+        <details>
+          <summary>九么网页版支持哪些浏览器？</summary>
+          <p>主流现代浏览器均可正常使用，包括 Chrome、Edge、Safari 与各品牌手机自带浏览器。建议保持浏览器为较新版本，以获得完整的响应式体验。</p>
+        </details>
+        <details>
+          <summary>在手机上使用九么网页版需要注意什么？</summary>
+          <p>建议使用竖屏浏览，并将页面添加到主屏幕快捷方式，便于下次直接打开。使用移动数据时如遇加载缓慢，可切换至稳定网络后重试。</p>
+        </details>
+        <details>
+          <summary>如何退出九么网页版登录？</summary>
+          <p>在页面右上角账号区域选择“退出登录”即可。公共设备使用后务必手动退出，并关闭浏览器标签页，避免账号状态被他人继续使用。</p>
+        </details>
+        <details>
+          <summary>九么网页版会保存我的哪些设置？</summary>
+          <p>主要保存显示偏好、收藏内容与常用入口等与账号相关的配置。关闭浏览器不会影响这些数据，重新登录后会自动恢复。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">现在就去九么网页版官网体验</h2>
+        <p>无需安装、无需等待，打开浏览器即可开始。九么网页版在线登录入口随时为你开放，多端同步，安全稳定，把常用的内容放进收藏，下次直接接着用。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">进入九么网页版登录入口</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>九么网页版</h3>
+        <p class="brandline">九么网页版官方网站，提供在线登录入口、使用教程与功能动态说明。浏览器直达，多端同步，让日常使用更轻松。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#entry">登录入口</a></li>
+          <li><a href="#guide">使用教程</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">上手指南</a></li>
+          <li><a href="#news">更新记录</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务热线：400-900-0921</li>
+          <li>邮箱：support@jiume-web.example</li>
+          <li>服务时间：周一至周日 9:00–21:00</li>
+          <li>内容更新：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九么网页版 官方网站 · 保留所有权利</span>
+      <span>本页关键词：九么网页版 · 九么网页版在线登录入口 · 九么网页版登录官网</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">九么网页版提示</h3>
+    <p id="modalText"></p>
+    <button class="btn btn-primary" id="modalOk" type="button">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.jiume-web.example/#website",
+      "name":"九么网页版",
+      "alternateName":"九么网页版官网",
+      "url":"https://www.jiume-web.example/",
+      "inLanguage":"zh-CN",
+      "description":"九么网页版官方品牌站，提供九么网页版在线登录入口、下载安装指引与使用教程。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.jiume-web.example/#org",
+      "name":"九么网页版",
+      "url":"https://www.jiume-web.example/",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "telephone":"400-900-0921",
+        "contactType":"customer support",
+        "availableLanguage":"zh-CN"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"九么网页版的官方入口如何确认？","acceptedAnswer":{"@type":"Answer","text":"通过官网首页进入，页面顶部有九么网页版品牌标识与统一导航，地址与官网不一致时应立即关闭。"}},
+        {"@type":"Question","name":"九么网页版支持哪些浏览器？","acceptedAnswer":{"@type":"Answer","text":"Chrome、Edge、Safari 以及各品牌手机自带浏览器均可正常使用，建议保持浏览器为较新版本。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 资讯搜索 + 标签筛选 */
+  var searchInput=document.getElementById('newsSearch');
+  var empty=document.getElementById('newsEmpty');
+  var grid=document.getElementById('newsGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.news'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeTag='全部';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tagOk=(activeTag==='全部')||(c.dataset.tag===activeTag);
+      var text=(c.dataset.text+' '+c.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    empty.classList.toggle('show',shown===0);
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 3. 点赞状态与数字变化 */
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var pressed=likeBtn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(likeBtn.dataset.count,10);
+      var nEl=likeBtn.querySelector('.n');
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        nEl.textContent=base;
+        toast('已取消点赞');
+      }else{
+        likeBtn.setAttribute('aria-pressed','true');
+        nEl.textContent=base+1;
+        toast('感谢点赞，已为你记录');
+      }
+      return;
+    }
+    var favBtn=e.target.closest('.fav-btn');
+    if(favBtn){
+      var on=favBtn.getAttribute('aria-pressed')==='true';
+      if(on){
+        favBtn.setAttribute('aria-pressed','false');
+        favBtn.textContent='☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        favBtn.setAttribute('aria-pressed','true');
+        favBtn.textContent='★ 已收藏';
+        toast('已加入收藏，九么网页版收藏夹可跨设备同步');
+      }
+    }
+  });
+
+  /* 4. 文章展开 */
+  document.querySelectorAll('.more').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var extra=btn.nextElementSibling;
+      var open=extra.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.textContent=open?'收起说明':'展开更多说明';
+    });
+  });
+
+  /* 5. 复制链接 Toast */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制，可分享给朋友');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('链接已复制，可分享给朋友');}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 6. 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 7. 弹窗（登录入口提示） */
+  var modal=document.getElementById('modal');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,text){
+    document.getElementById('modalTitle').textContent=title;
+    modalText.textContent=text;
+    modal.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){modal.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  document.querySelectorAll('a[href="#entry"], .nav-cta').forEach(function(a){
+    a.addEventListener('click',function(){
+      setTimeout(function(){
+        openModal('九么网页版登录提示','请认准页面顶部的“九么网页版”标识进入登录入口；登录后建议开启设备提醒，并在公共设备使用结束后主动退出账号。');
+      },380);
+    });
+  });
+})();
+</script>
+</body>
+</html>
