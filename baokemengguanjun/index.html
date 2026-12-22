@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宝可梦冠军手游_宝可梦冠军手游对战攻略_宝可梦冠军手游阵容推荐</title>
+<meta name="description" content="宝可梦冠军手游官方资讯站，提供宝可梦冠军手游对战攻略、宝可梦冠军手游阵容推荐与宝可梦冠军手游版本动态，帮助训练家看懂对战体系与养成路线。">
+<meta name="keywords" content="宝可梦冠军手游,宝可梦冠军手游对战攻略,宝可梦冠军手游阵容推荐">
+<link rel="canonical" href="https://www.pokemonchampion.example/">
+<meta property="og:title" content="宝可梦冠军手游_宝可梦冠军手游对战攻略_宝可梦冠军手游阵容推荐">
+<meta property="og:description" content="宝可梦冠军手游官方资讯站，提供宝可梦冠军手游对战攻略、宝可梦冠军手游阵容推荐与版本动态。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "宝可梦冠军手游",
+      "url": "https://www.pokemonchampion.example/",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.pokemonchampion.example/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "宝可梦冠军手游",
+      "url": "https://www.pokemonchampion.example/",
+      "description": "宝可梦冠军手游资讯与对战社区，专注宝可梦冠军手游对战攻略与阵容推荐。",
+      "foundingDate": "2024-03-12",
+      "sameAs": [
+        "https://www.pokemonchampion.example/community",
+        "https://www.pokemonchampion.example/guide"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "宝可梦冠军手游的段位机制是怎样的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "宝可梦冠军手游采用赛季轮换的排位体系，从新秀、精英、大师到冠军联赛逐级递进，胜负与阵容搭配会共同影响段位积分。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "宝可梦冠军手游对战攻略从哪里看起？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议先熟悉属性克制与速度线，再学习天气、场地与太晶化时机，最后结合宝可梦冠军手游阵容推荐打磨队伍的容错率。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#1f6feb;
+    --brand-dark:#0d3a8f;
+    --brand-soft:#e8f1ff;
+    --accent:#f5a623;
+    --accent-dark:#b8730a;
+    --ink:#12203a;
+    --ink-2:#3c4c68;
+    --ink-3:#6c7d99;
+    --line:#dbe4f2;
+    --bg:#f6f9ff;
+    --panel:#ffffff;
+    --radius:16px;
+    --shadow:0 6px 24px rgba(18,32,58,.08);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.6vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:2px;
+  }
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(14px,3vw,28px)}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  /* Header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    min-height:64px;
+  }
+  .logo{
+    display:inline-flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:clamp(1.05rem,2.2vw,1.3rem);
+    color:var(--brand-dark);letter-spacing:.5px;text-decoration:none;
+    cursor:pointer;
+  }
+  .logo:hover{text-decoration:none;color:var(--brand)}
+  .logo-mark{
+    width:34px;height:34px;border-radius:50%;flex:0 0 auto;
+    background:radial-gradient(circle at 32% 32%,#ffffff 0 14%,var(--brand) 15% 46%,#ffffff 47% 56%,var(--brand-dark) 57% 100%);
+    box-shadow:inset 0 0 0 2px #ffffff,0 2px 8px rgba(13,58,143,.28);
+  }
+  .nav-toggle{
+    display:none;background:var(--brand-soft);border:1px solid var(--line);
+    color:var(--brand-dark);font-size:1rem;font-weight:700;
+    padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+  }
+  .nav-toggle:hover{background:#d9e7ff}
+  .site-nav ul{
+    display:flex;gap:clamp(.4rem,1.6vw,1.4rem);list-style:none;
+    margin:0;padding:0;flex-wrap:wrap;
+  }
+  .site-nav a{
+    display:block;padding:.45rem .3rem;color:var(--ink-2);
+    font-weight:600;font-size:.95rem;border-bottom:2px solid transparent;
+    transition:color .2s,border-color .2s;
+  }
+  .site-nav a:hover{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(150deg,#eaf2ff 0%,#f7fbff 45%,#eef6ff 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8vw;top:-10vw;width:44vw;height:44vw;
+    border-radius:50%;background:radial-gradient(circle,rgba(31,111,235,.14),transparent 62%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1rem,3vw,2.6rem);
+    align-items:center;padding:clamp(2rem,5vw,4rem) 0;
+    position:relative;z-index:1;
+  }
+  .eyebrow{
+    display:inline-block;margin:0 0 .9rem;padding:.3rem .8rem;
+    background:var(--brand);color:#fff;font-size:.8rem;font-weight:700;
+    border-radius:999px;letter-spacing:1px;
+  }
+  h1{
+    margin:0 0 1rem;font-size:clamp(1.7rem,4.6vw,2.7rem);
+    line-height:1.3;letter-spacing:.5px;
+  }
+  h1 span{color:var(--brand)}
+  .hero-lead{margin:0 0 1.5rem;color:var(--ink-2);font-size:clamp(.98rem,1.7vw,1.08rem)}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.7rem 1.4rem;border-radius:12px;font-weight:700;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(31,111,235,.3)}
+  .btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+  .hero-stats{display:flex;gap:clamp(1rem,3vw,2.2rem);flex-wrap:wrap;list-style:none;margin:0;padding:0}
+  .hero-stats li{font-size:.88rem;color:var(--ink-3)}
+  .hero-stats b{display:block;font-size:clamp(1.15rem,2.6vw,1.5rem);color:var(--brand-dark);line-height:1.2}
+  .hero-visual{
+    border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow);background:#fff;
+  }
+  .hero-visual img{width:100%;aspect-ratio:16/11;object-fit:cover}
+
+  /* Sections */
+  section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+  .section-head{margin-bottom:clamp(1.2rem,3vw,2rem);max-width:820px}
+  h2{
+    margin:0 0 .6rem;font-size:clamp(1.32rem,3.1vw,1.85rem);
+    line-height:1.35;letter-spacing:.4px;
+  }
+  h2::before{
+    content:"";display:inline-block;width:28px;height:4px;border-radius:2px;
+    background:var(--accent);vertical-align:middle;margin-right:.6rem;
+  }
+  h3{margin:0 0 .5rem;font-size:clamp(1.02rem,2.1vw,1.16rem);line-height:1.5}
+  .section-head p{margin:0;color:var(--ink-2)}
+
+  .alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+  /* Grid cards */
+  .grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+  .grid-3{grid-template-columns:repeat(auto-fit,minmax(265px,1fr))}
+  .grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+  .card{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+    transition:transform .2s ease,box-shadow .25s ease,border-color .2s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(18,32,58,.12);border-color:#c4d8fb}
+  .card p{margin:.4rem 0 0;color:var(--ink-2);font-size:.95rem}
+  .card-badge{
+    display:inline-block;font-size:.75rem;font-weight:700;color:var(--accent-dark);
+    background:#fff5e2;border:1px solid #ffe3b0;border-radius:999px;
+    padding:.15rem .65rem;margin-bottom:.7rem;align-self:flex-start;
+  }
+  .card-figure img{
+    width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;
+    border:1px solid var(--line);margin-bottom:.9rem;
+  }
+  .tag-list{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem;list-style:none;padding:0}
+  .tag{
+    font-size:.76rem;font-weight:600;color:var(--brand-dark);
+    background:var(--brand-soft);border-radius:8px;padding:.2rem .6rem;border:1px solid #cfe0fd;
+  }
+
+  /* article list with filter */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+    margin-bottom:1.2rem;
+  }
+  .search-box{
+    display:flex;align-items:center;gap:.5rem;background:#fff;
+    border:1px solid var(--line);border-radius:12px;padding:.35rem .5rem .35rem .9rem;
+    flex:1 1 240px;max-width:380px;box-shadow:var(--shadow);
+  }
+  .search-box input{
+    border:0;outline:0;background:transparent;font:inherit;color:var(--ink);
+    flex:1;min-width:0;padding:.35rem 0;
+  }
+  .search-box button{
+    background:var(--brand);color:#fff;border:0;border-radius:9px;
+    padding:.45rem .85rem;font:inherit;font-weight:700;font-size:.85rem;cursor:pointer;
+  }
+  .search-box button:hover{background:var(--brand-dark)}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.32rem .9rem;font-size:.85rem;font-weight:600;
+    cursor:pointer;transition:background .2s,color .2s,border-color .2s;
+  }
+  .chip:hover{background:var(--brand-soft);color:var(--brand-dark)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .filter-note{font-size:.85rem;color:var(--ink-3);margin:0 0 1rem}
+  .article-list{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));list-style:none;margin:0;padding:0}
+  .article-item{
+    border:1px solid var(--line);border-radius:var(--radius);background:#fff;
+    padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+    transition:transform .2s,border-color .2s;
+    display:flex;flex-direction:column;gap:.5rem;
+  }
+  .article-item:hover{transform:translateY(-3px);border-color:#c4d8fb}
+  .article-meta{font-size:.78rem;color:var(--ink-3);display:flex;gap:.7rem;flex-wrap:wrap}
+  .article-item h3{margin:0}
+  .article-item p{margin:0;color:var(--ink-2);font-size:.94rem}
+  .article-foot{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-top:.3rem}
+  .mini-btn{
+    display:inline-flex;align-items:center;gap:.3rem;
+    background:var(--brand-soft);color:var(--brand-dark);border:1px solid #cfe0fd;
+    border-radius:9px;padding:.3rem .7rem;font-size:.82rem;font-weight:700;cursor:pointer;
+    transition:background .2s,color .2s;
+  }
+  .mini-btn:hover{background:#d3e3ff}
+  .mini-btn.is-active{background:#e6f7ee;border-color:#bde5cf;color:#12794a}
+  .mini-btn.is-like{background:#ffeef4;border-color:#ffc9dc;color:#c0266b}
+  .empty-state{
+    grid-column:1/-1;text-align:center;color:var(--ink-3);
+    border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;background:#fff;
+  }
+
+  /* lineup comparison */
+  .compare{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .compare-card{
+    background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);
+    border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);
+  }
+  .compare-card.warn{border-left-color:var(--accent)}
+  .compare-card h3{margin-bottom:.6rem}
+  .compare-card ul{margin:.4rem 0 0;padding-left:1.15rem;color:var(--ink-2);font-size:.94rem}
+  .compare-card li{margin-bottom:.35rem}
+
+  /* FAQ */
+  .faq{display:grid;gap:.8rem;max-width:900px}
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;box-shadow:var(--shadow)}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;
+    padding:1rem 1.15rem;font:inherit;font-weight:700;color:var(--ink);
+    cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:var(--brand-soft)}
+  .faq-q .plus{
+    flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);
+    color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem;
+    transition:transform .2s,background .2s;
+  }
+  .faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);background:var(--accent);color:#fff}
+  .faq-a{
+    padding:0 1.15rem;max-height:0;overflow:hidden;
+    transition:max-height .3s ease,padding .3s ease;
+    color:var(--ink-2);font-size:.95rem;
+  }
+  .faq-a p{margin:0 0 .9rem}
+  .faq-item.open .faq-a{max-height:340px;padding-bottom:.2rem}
+
+  /* timeline / news */
+  .news-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+  .news{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+  }
+  .news time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.3px}
+  .news h3{margin:.45rem 0 .4rem;font-size:1.02rem}
+  .news p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+  /* cta band */
+  .cta-band{
+    background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+    color:#fff;border-radius:var(--radius);
+    padding:clamp(1.6rem,4vw,2.8rem);display:grid;gap:1rem;
+    grid-template-columns:1.4fr 1fr;align-items:center;
+    box-shadow:0 14px 34px rgba(13,58,143,.26);
+  }
+  .cta-band h2{color:#fff;margin-bottom:.4rem}
+  .cta-band h2::before{background:#ffd479}
+  .cta-band p{margin:0;color:#dbe7ff;font-size:.96rem}
+  .cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+  .cta-band .btn-primary:hover{background:#ffd479;color:var(--brand-dark)}
+  .cta-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+  .cta-band .btn-ghost:hover{background:rgba(255,255,255,.22)}
+  .cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+
+  /* footer */
+  .site-footer{
+    background:#0e1b33;color:#c6d4ec;padding:clamp(2rem,4vw,2.8rem) 0 1.2rem;
+  }
+  .footer-grid{
+    display:grid;gap:1.6rem;grid-template-columns:1.6fr 1fr 1fr;
+  }
+  .site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+  .site-footer p{margin:.3rem 0;font-size:.9rem;color:#a9bcd8}
+  .site-footer ul{list-style:none;margin:0;padding:0}
+  .site-footer li{margin-bottom:.4rem}
+  .site-footer a{color:#c6d4ec;font-size:.9rem}
+  .site-footer a:hover{color:#ffd479;text-decoration:none}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+    font-size:.82rem;color:#8fa5c6;
+  }
+
+  /* floating */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:#12203a;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+    font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 8px 24px rgba(0,0,0,.28);
+    max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:18px;bottom:18px;z-index:110;
+    width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+    background:#fff;color:var(--brand-dark);font-size:1.1rem;font-weight:800;
+    cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .2s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{transform:translateY(-3px);background:var(--brand-soft)}
+
+  .modal-backdrop{
+    position:fixed;inset:0;background:rgba(14,27,51,.55);
+    display:none;place-items:center;z-index:130;padding:1rem;
+  }
+  .modal-backdrop.show{display:grid}
+  .modal{
+    background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+    padding:1.4rem 1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+    max-height:86vh;overflow:auto;
+  }
+  .modal h3{margin-bottom:.5rem}
+  .modal p{margin:.5rem 0;color:var(--ink-2);font-size:.94rem}
+  .modal-close{
+    float:right;background:var(--brand-soft);border:1px solid var(--line);
+    border-radius:9px;padding:.3rem .7rem;cursor:pointer;font-weight:700;color:var(--brand-dark);
+  }
+  .modal-close:hover{background:#d9e7ff}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+    .hero-visual{max-width:560px}
+    .cta-band{grid-template-columns:1fr}
+    .cta-actions{justify-content:flex-start}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex}
+    .site-nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 12px 26px rgba(18,32,58,.12);
+      display:none;
+    }
+    .site-nav.open{display:block}
+    .site-nav ul{flex-direction:column;gap:0;padding:.4rem .8rem .8rem}
+    .site-nav a{padding:.7rem .4rem;border-bottom:1px solid var(--line)}
+    .site-nav li:last-child a{border-bottom:0}
+    .footer-grid{grid-template-columns:1fr}
+    .hero-stats{gap:1.1rem}
+    .toolbar{flex-direction:column;align-items:stretch}
+    .search-box{max-width:none}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="宝可梦冠军手游首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      宝可梦冠军手游
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">对战概览</a></li>
+        <li><a href="#guide">对战攻略</a></li>
+        <li><a href="#lineup">阵容推荐</a></li>
+        <li><a href="#news">版本动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">2026 赛季 · 训练家资讯站</p>
+        <h1>宝可梦冠军手游：<span>对战攻略</span>与阵容搭配的完整参考</h1>
+        <p class="hero-lead">从属性克制、速度线安排到太晶化时机，本站围绕宝可梦冠军手游持续更新对战攻略与阵容推荐，帮助新老训练家把每一场排位赛打得更稳。内容经过对战社区实测整理，覆盖单打、双打与赛季挑战三种主要模式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看对战攻略</a>
+          <a class="btn btn-ghost" href="#lineup">挑选阵容模板</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>128+</b>收录宝可梦条目</li>
+          <li><b>36</b>套实战阵容模板</li>
+          <li><b>每周</b>版本环境更新</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1000&q=70"
+             alt="宝可梦冠军手游对战场景：训练家在屏幕前调整阵容配置" width="1000" height="688" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>认识宝可梦冠军手游的对战框架</h2>
+        <p>宝可梦冠军手游把经典回合制对战压缩到更适合移动端的节奏里，保留属性、特性、道具与天气的核心逻辑，同时用更短的赛制推动对局密度。理解这套框架，是后续切入宝可梦冠军手游对战攻略的前提。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="card-badge">核心机制</span>
+          <h3>属性与克制关系</h3>
+          <p>十八种属性构成完整的克制网络，双属性宝可梦会出现四倍弱点与半减抗性。开局判断对手可能的技能池，比盲目堆高攻击更重要，这也是宝可梦冠军手游对战攻略里出现频率最高的基础功课。</p>
+          <ul class="tag-list"><li class="tag">属性克制</li><li class="tag">抗性计算</li></ul>
+        </article>
+        <article class="card">
+          <span class="card-badge">节奏控制</span>
+          <h3>速度线与先手权</h3>
+          <p>速度差距决定谁先出手，而先手往往等于换掉一个克制位。宝可梦冠军手游中常见的做法是给关键输出留出先制技能，或者用顺风、戏法空间把速度线整体改写，让慢速肉盾也能抢到节奏。</p>
+          <ul class="tag-list"><li class="tag">速度线</li><li class="tag">先制技能</li></ul>
+        </article>
+        <article class="card">
+          <span class="card-badge">资源管理</span>
+          <h3>道具与太晶化时机</h3>
+          <p>携带物的选择直接决定一只宝可梦的定位，而太晶化作为单局有限的资源，需要留到决定性回合。很多新手输掉比赛并非不懂属性相克，而是太早交掉太晶化，让后续的关键回合失去翻盘手段。</p>
+          <ul class="tag-list"><li class="tag">携带物</li><li class="tag">太晶化</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>宝可梦冠军手游对战攻略检索</h2>
+        <p>按主题与关键词筛选你需要的攻略内容，搜索框支持对标题与摘要的实时过滤，输入任意关键词即可即时看到匹配结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索宝可梦冠军手游对战攻略</label>
+          <input id="searchInput" type="search" placeholder="搜索：天气队 / 速度线 / 太晶化 / 双打…" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="按分类筛选攻略">
+          <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-cat="基础" aria-pressed="false">基础</button>
+          <button class="chip" type="button" data-cat="单打" aria-pressed="false">单打</button>
+          <button class="chip" type="button" data-cat="双打" aria-pressed="false">双打</button>
+          <button class="chip" type="button" data-cat="养成" aria-pressed="false">养成</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部 6 篇攻略。</p>
+
+      <ul class="article-list" id="articleList">
+        <li class="article-item" data-cat="基础">
+          <div class="article-meta"><span>基础</span><span>2026-11-28</span></div>
+          <h3>新手第一课：用三分钟读懂属性克制表</h3>
+          <p>很多训练家一上来就想学复杂套路，其实宝可梦冠军手游的对局胜负，往往在选人阶段就已经分出七成。先把十八属性克制记到能条件反射，再谈其他。</p>
+          <div class="article-foot">
+            <button class="mini-btn js-like" type="button">♡ 点赞 <span class="num">128</span></button>
+            <button class="mini-btn js-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn js-copy" type="button">⧉ 复制链接</button>
+          </div>
+        </li>
+        <li class="article-item" data-cat="双打">
+          <div class="article-meta"><span>双打</span><span>2026-11-24</span></div>
+          <h3>天气队进阶：晴雨雪沙四种思路的取舍</h3>
+          <p>天气队在宝可梦冠军手游双打里始终占有一席之地，但天气覆盖容易互相干扰。本文拆解四种天气对速度、技能威力与续航的影响，给出适用场景。</p>
+          <div class="article-foot">
+            <button class="mini-btn js-like" type="button">♡ 点赞 <span class="num">96</span></button>
+            <button class="mini-btn js-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn js-copy" type="button">⧉ 复制链接</button>
+          </div>
+        </li>
+        <li class="article-item" data-cat="单打">
+          <div class="article-meta"><span>单打</span><span>2026-11-20</span></div>
+          <h3>单打节奏解析：什么时候该主动换人</h3>
+          <p>单打的核心是信息差。盲目换人会白送对手一个回合，但该换不换又会带来连锁崩溃。本文给出一套基于对手剩余宝可梦数量的换人判断框架。</p>
+          <div class="article-foot">
+            <button class="mini-btn js-like" type="button">♡ 点赞 <span class="num">74</span></button>
+            <button class="mini-btn js-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn js-copy" type="button">⧉ 复制链接</button>
+          </div>
+        </li>
+        <li class="article-item" data-cat="基础">
+          <div class="article-meta"><span>基础</span><span>2026-11-15</span></div>
+          <h3>太晶化时机：把资源花在刀刃上</h3>
+          <p>太晶化是一场对局中为数不多的“翻盘按钮”。什么时候用、给谁用、用什么属性，直接决定残局走向。本文用三个典型残局说明判断顺序。</p>
+          <div class="article-foot">
+            <button class="mini-btn js-like" type="button">♡ 点赞 <span class="num">152</span></button>
+            <button class="mini-btn js-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn js-copy" type="button">⧉ 复制链接</button>
+          </div>
+        </li>
+        <li class="article-item" data-cat="养成">
+          <div class="article-meta"><span>养成</span><span>2026-11-10</span></div>
+          <h3>个体值与努力值：新手常见的三个误区</h3>
+          <p>努力值分配不必追求“平均”，而是要围绕队伍定位做取舍。速度卡线、耐久阈值与输出溢出，是宝可梦冠军手游养成中最实用的三个抓手。</p>
+          <div class="article-foot">
+            <button class="mini-btn js-like" type="button">♡ 点赞 <span class="num">63</span></button>
+            <button class="mini-btn js-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn js-copy" type="button">⧉ 复制链接</button>
+          </div>
+        </li>
+        <li class="article-item" data-cat="双打">
+          <div class="article-meta"><span>双打</span><span>2026-11-06</span></div>
+          <h3>开场上限：先手控场与保护技能的配合</h3>
+          <p>双打开局两回合往往决定整局走势。保护技能不是拖延，而是为队友创造输出窗口。合理的开场组合能让宝可梦冠军手游的高分段对局稳定不少。</p>
+          <div class="article-foot">
+            <button class="mini-btn js-like" type="button">♡ 点赞 <span class="num">88</span></button>
+            <button class="mini-btn js-fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn js-copy" type="button">⧉ 复制链接</button>
+          </div>
+        </li>
+        <li class="empty-state" id="emptyState" hidden>没有找到匹配的攻略，试试更换关键词，或者切换分类后再看。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="lineup">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>宝可梦冠军手游阵容推荐与配置思路</h2>
+        <p>阵容推荐不是抄一份名单就能赢，而是理解每只宝可梦在队伍里承担的作用。下面三套模板分别对应不同的对局节奏，可按当前赛季环境调整替换位。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card card-figure">
+          <img loading="lazy" width="800" height="500"
+               src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70"
+               alt="宝可梦冠军手游阵容推荐示意：训练家在对战界面中确认队伍配置">
+          <h3>稳健均衡队 · 适合新手上分</h3>
+          <p>以一支物理输出、一支特殊输出加一名辅助为核心，再补两名抗性覆盖面广的队友。思路是先站住场，再找机会输出，容错率高，适合刚接触宝可梦冠军手游排位的新手。</p>
+          <ul class="tag-list"><li class="tag">高容错</li><li class="tag">双核输出</li><li class="tag">抗性广</li></ul>
+        </article>
+        <article class="card card-figure">
+          <img loading="lazy" width="800" height="500"
+               src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=70"
+               alt="宝可梦冠军手游双打阵容：开局控场与保护技能的配合演示">
+          <h3>高速压制队 · 双打快攻</h3>
+          <p>围绕速度线偷分，用先制技能和场地效果把节奏拉到最快。缺点是怕对面拖入残局，因此需要一名能在逆风时稳住血线的宝可梦做保险。</p>
+          <ul class="tag-list"><li class="tag">高速度</li><li class="tag">先制技能</li><li class="tag">压节奏</li></ul>
+        </article>
+        <article class="card card-figure">
+          <img loading="lazy" width="800" height="500"
+               src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=70"
+               alt="宝可梦冠军手游天气队阵容：晴天与雨天两种天气思路对比">
+          <h3>天气控制队 · 环境针对</h3>
+          <p>根据赛季环境选择晴天或雨天，利用天气带来的技能加成与速度变化打出爆发。天气队对操作要求高，但一旦成型，在同环境里能打出非常稳定的压制效果。</p>
+          <ul class="tag-list"><li class="tag">天气系统</li><li class="tag">爆发输出</li><li class="tag">环境针对</li></ul>
+        </article>
+        <article class="card card-figure">
+          <img loading="lazy" width="800" height="500"
+               src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=800&q=70"
+               alt="宝可梦冠军手游慢速肉盾阵容：戏法空间与残局续航配置">
+          <h3>空间反打队 · 残局专家</h3>
+          <p>用戏法空间把速度线彻底颠倒，让慢速高耐久的宝可梦成为主力。这套宝可梦冠军手游阵容推荐的重点在于把控空间开启的回合与退场时机。</p>
+          <ul class="tag-list"><li class="tag">戏法空间</li><li class="tag">高耐久</li><li class="tag">残局强</li></ul>
+        </article>
+      </div>
+
+      <div class="compare" style="margin-top:1.6rem">
+        <div class="compare-card">
+          <h3>配置建议：先定定位，再谈配招</h3>
+          <ul>
+            <li>启动位负责铺场与压制，技能选择要兼顾续航。</li>
+            <li>中转位解决换人时的双倍弱点暴露问题。</li>
+            <li>收割位保留先制技能，处理残血与高速威胁。</li>
+          </ul>
+        </div>
+        <div class="compare-card warn">
+          <h3>常见误区：别让阵容只靠一个核心</h3>
+          <ul>
+            <li>过度依赖单点输出，一旦被针对整队瘫痪。</li>
+            <li>不带清场技能，残局被对手拖住节奏。</li>
+            <li>太晶化资源提前用掉，关键回合无牌可打。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>宝可梦冠军手游版本动态与资讯</h2>
+        <p>环境每动一次，阵容推荐就要跟着调整。以下内容按时间顺序记录近期与宝可梦冠军手游相关的对战环境变化与社区观察。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>2026 冬季赛季开启，段位奖励同步刷新</h3>
+          <p>新赛季沿用轮换环境，部分高使用率的宝可梦技能池做了微调。赛季初期建议以稳健均衡队起步，观察对手阵容后再决定是否切换快攻思路。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-27">2026-11-27</time>
+          <h3>双打环境观察：天气覆盖面提升</h3>
+          <p>近两周天队出场率明显上升，带天气的辅助位成为热门选择。对抗思路可以准备一名能改写天气的中转位，避免被对手把节奏完全带走。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-22">2026-11-22</time>
+          <h3>社区玩家征集：你心中的最佳太晶化属性</h3>
+          <p>社区发起了一轮关于太晶化属性的讨论，多数玩家认为太晶化的价值在于对位，而不是单纯的属性堆叠。相关讨论已整理进对战攻略栏目。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>养成效率优化，努力值调整成本降低</h3>
+          <p>养成环节的操作负担有所减轻，训练家可以把更多精力放在速度线与耐久阈值的计算上。对于新手来说，养成门槛降低也让宝可梦冠军手游阵容推荐更容易落地。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-12">2026-11-12</time>
+          <h3>单打排位复盘：换人时机的三个信号</h3>
+          <p>社区整理了大量单打录像，发现多数崩盘发生在“该换不换”的回合。判断依据包括对手剩余宝可梦数量、己方输出是否溢出以及残局续航能力。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-05">2026-11-05</time>
+          <h3>训练家访谈：慢速队如何稳住节奏</h3>
+          <p>一位长期使用空间反打队的玩家分享了自己的经验：空间不是开出来就赢，关键在于退场顺序与保护技能的衔接，这些都写进了进阶攻略的案例里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题解答</h2>
+        <p>关于宝可梦冠军手游的段位、阵容与养成，训练家问得最多的问题集中在这里，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">宝可梦冠军手游的段位机制是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>宝可梦冠军手游采用赛季轮换的排位体系，从新秀、精英、大师到冠军联赛逐级递进。段位积分由胜负、对手层级与队伍配置共同影响，赛季结算时按最高段位发放奖励。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">宝可梦冠军手游对战攻略应该从哪里看起？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先熟悉属性克制与速度线，再学习天气、场地与太晶化的时机判断，最后结合宝可梦冠军手游阵容推荐打磨队伍的容错率。顺序不要颠倒，基础不牢很容易在选人阶段吃亏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新手更适合先练单打还是双打？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>单打回合数少、判断链更短，适合熟悉克制关系与换人逻辑；双打更强调配合与保护技能衔接，信息量更大。多数训练家的路径是先用单打建立直觉，再转入双打学习配合。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">阵容推荐能直接照搬吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>模板的意义是提供思路与结构，而不是固定答案。环境变化、对手习惯与自身操作风格都会影响阵容表现，建议在模板基础上替换一到两个位置，形成自己的判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">努力值一定要追求极限吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不必。速度卡线、耐久过阈值、输出刚好溢出，是更实用的思路。盲目堆极限往往浪费属性点，让队伍在面对多目标时缺乏弹性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>加入宝可梦冠军手游训练家社区</h2>
+          <p>每周更新对战攻略与阵容推荐，参与环境讨论、复盘自己的排位录像，也可以把你总结的套路投稿给社区。我们会在整理后署名发布。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="openModal">投稿入口</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本站</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>宝可梦冠军手游</h3>
+        <p>专注宝可梦冠军手游的对战攻略、阵容推荐与版本动态，用清晰的结构帮训练家看懂环境变化，把每一场对局打得更从容。</p>
+        <p>内容更新：2026 年 12 月</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">对战概览</a></li>
+          <li><a href="#guide">对战攻略</a></li>
+          <li><a href="#lineup">阵容推荐</a></li>
+          <li><a href="#news">版本动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">参与投稿</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 宝可梦冠军手游训练家资讯站</span>
+      <span>本站内容为对战经验整理，仅供训练家交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" id="modalClose">关闭</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>欢迎分享你的宝可梦冠军手游对战经验，包括阵容思路、复盘记录与环境观察。优秀内容会整理进对战攻略与阵容推荐栏目。</p>
+    <p>请将稿件的标题、思路概述与战绩说明发至社区邮箱 <strong>team@pokemonchampion.example</strong>，我们会在三个工作日内回复。</p>
+    <p>投稿小提示：写清楚阵容定位、关键回合的处理方式，以及这套思路适用的段位区间，会更容易通过审核。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 攻略搜索 + 分类筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chipGroup = document.getElementById('chipGroup');
+  var articleList = document.getElementById('articleList');
+  var emptyState = document.getElementById('emptyState');
+  var filterNote = document.getElementById('filterNote');
+  var items = Array.prototype.slice.call(articleList.querySelectorAll('.article-item'));
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute('data-cat');
+      var text = item.textContent.toLowerCase();
+      var matchCat = (activeCat === 'all' || cat === activeCat);
+      var matchKw = (kw === '' || text.indexOf(kw) > -1);
+      if(matchCat && matchKw){
+        item.hidden = false;
+        item.style.display = '';
+        visible++;
+      } else {
+        item.hidden = true;
+        item.style.display = 'none';
+      }
+    });
+    emptyState.hidden = visible !== 0;
+    filterNote.textContent = kw
+      ? '关键词「' + searchInput.value.trim() + '」匹配到 ' + visible + ' 篇攻略。'
+      : '当前显示 ' + (activeCat === 'all' ? '全部 ' : activeCat + ' ') + visible + ' 篇攻略。';
+  }
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选攻略');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  chipGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    activeCat = btn.getAttribute('data-cat');
+    Array.prototype.forEach.call(chipGroup.querySelectorAll('.chip'), function(c){
+      c.setAttribute('aria-pressed', c === btn ? 'true' : 'false');
+    });
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  articleList.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.js-like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = likeBtn.classList.toggle('is-like');
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.js-fav');
+    if(favBtn){
+      var faved = favBtn.classList.toggle('is-active');
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.js-copy');
+    if(copyBtn){
+      var title = copyBtn.closest('.article-item').querySelector('h3').textContent.trim();
+      var link = location.origin + location.pathname + '#guide';
+      var text = title + ' · ' + link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var expanded = q.getAttribute('aria-expanded') === 'true';
+    Array.prototype.forEach.call(faqList.querySelectorAll('.faq-item'), function(f){
+      f.classList.remove('open');
+      f.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!expanded){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var openModal = document.getElementById('openModal');
+  var modalClose = document.getElementById('modalClose');
+  function openM(){ backdrop.classList.add('show'); modalClose.focus(); }
+  function closeM(){ backdrop.classList.remove('show'); openModal.focus(); }
+  openModal.addEventListener('click', openM);
+  modalClose.addEventListener('click', closeM);
+  backdrop.addEventListener('click', function(e){ if(e.target === backdrop) closeM(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('show')) closeM();
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).then(function(){
+        showToast('已调起系统分享');
+      }).catch(function(){});
+    } else {
+      var input = document.createElement('input');
+      input.value = url;
+      document.body.appendChild(input);
+      input.select();
+      try{ document.execCommand('copy'); showToast('分享链接已复制，快去发给队友吧'); }
+      catch(err){ showToast('请复制地址栏链接分享给队友'); }
+      document.body.removeChild(input);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* Logo 提示 */
+  document.querySelector('.logo').addEventListener('click', function(){
+    showToast('欢迎来到宝可梦冠军手游训练家资讯站');
+  });
+})();
+</script>
+</body>
+</html>
